@@ -1,0 +1,6 @@
+{
+  "name": "SUNROCK",
+  "description": "Clean and smart solar energy for your business. Sustainable energy solutions made easy, reliable, and tailor-made for Europe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
